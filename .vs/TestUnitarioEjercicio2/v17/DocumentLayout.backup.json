@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24C475B1-8DAA-42D7-87BD-71BCC261ED34}|TestProject2\\TestProject2.csproj|c:\\users\\guile\\source\\repos\\testunitarioejercicio2\\testproject2\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24C475B1-8DAA-42D7-87BD-71BCC261ED34}|TestProject2\\TestProject2.csproj|solutionrelative:testproject2\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0852C901-B512-420A-AC68-3EE5679D44C6}|CodigoDePrueba\\CodigoDePrueba.csproj|c:\\users\\guile\\source\\repos\\testunitarioejercicio2\\codigodeprueba\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0852C901-B512-420A-AC68-3EE5679D44C6}|CodigoDePrueba\\CodigoDePrueba.csproj|solutionrelative:codigodeprueba\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0852C901-B512-420A-AC68-3EE5679D44C6}|CodigoDePrueba\\CodigoDePrueba.csproj|c:\\users\\guile\\source\\repos\\testunitarioejercicio2\\codigodeprueba\\regladedescuento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0852C901-B512-420A-AC68-3EE5679D44C6}|CodigoDePrueba\\CodigoDePrueba.csproj|solutionrelative:codigodeprueba\\regladedescuento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0852C901-B512-420A-AC68-3EE5679D44C6}|CodigoDePrueba\\CodigoDePrueba.csproj|c:\\users\\guile\\source\\repos\\testunitarioejercicio2\\codigodeprueba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0852C901-B512-420A-AC68-3EE5679D44C6}|CodigoDePrueba\\CodigoDePrueba.csproj|solutionrelative:codigodeprueba\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\TestProject2\\Test1.cs",
+              "RelativeDocumentMoniker": "TestProject2\\Test1.cs",
+              "ToolTip": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\TestProject2\\Test1.cs",
+              "RelativeToolTip": "TestProject2\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:16:31.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\CodigoDePrueba\\Venta.cs",
+              "RelativeDocumentMoniker": "CodigoDePrueba\\Venta.cs",
+              "ToolTip": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\CodigoDePrueba\\Venta.cs",
+              "RelativeToolTip": "CodigoDePrueba\\Venta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T00:42:52.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReglaDeDescuento.cs",
+              "DocumentMoniker": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\CodigoDePrueba\\ReglaDeDescuento.cs",
+              "RelativeDocumentMoniker": "CodigoDePrueba\\ReglaDeDescuento.cs",
+              "ToolTip": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\CodigoDePrueba\\ReglaDeDescuento.cs",
+              "RelativeToolTip": "CodigoDePrueba\\ReglaDeDescuento.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T00:36:07.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\CodigoDePrueba\\Program.cs",
+              "RelativeDocumentMoniker": "CodigoDePrueba\\Program.cs",
+              "ToolTip": "C:\\Users\\guile\\source\\repos\\TestUnitarioEjercicio2\\CodigoDePrueba\\Program.cs",
+              "RelativeToolTip": "CodigoDePrueba\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T00:35:00.913Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 571,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

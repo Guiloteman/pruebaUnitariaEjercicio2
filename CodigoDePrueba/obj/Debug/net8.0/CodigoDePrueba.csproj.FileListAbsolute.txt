@@ -1,0 +1,14 @@
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\bin\Debug\net8.0\CodigoDePrueba.exe
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\bin\Debug\net8.0\CodigoDePrueba.deps.json
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\bin\Debug\net8.0\CodigoDePrueba.runtimeconfig.json
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\bin\Debug\net8.0\CodigoDePrueba.dll
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\bin\Debug\net8.0\CodigoDePrueba.pdb
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.AssemblyInfoInputs.cache
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.AssemblyInfo.cs
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.csproj.CoreCompileInputs.cache
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.dll
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\refint\CodigoDePrueba.dll
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.pdb
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\CodigoDePrueba.genruntimeconfig.cache
+C:\Users\guile\source\repos\TestUnitarioEjercicio2\CodigoDePrueba\obj\Debug\net8.0\ref\CodigoDePrueba.dll
